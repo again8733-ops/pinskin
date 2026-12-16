@@ -174,13 +174,31 @@
     max-width: 560px;
   }
   .aw-sub-row {
-    display: flex; align-items: center; gap: 10px;
+    position: relative;
+    overflow: hidden;
+    border: 1.5px solid var(--navy);
+    border-radius: 10px;
+    padding: 11px 80px 11px 14px;
+    background: #fff;
   }
   .aw-sub-name {
+    display: block;
     font-size: 15.5px; font-weight: 600; color: var(--navy);
-    flex: 1; min-width: 0; white-space: nowrap;
+    white-space: normal;
   }
-  .aw-sub-row .aw-tag { flex-shrink: 0; }
+  .aw-ribbon {
+    position: absolute;
+    top: 11px; right: -32px;
+    width: 124px;
+    text-align: center;
+    transform: rotate(40deg);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 10.5px; font-weight: 700; letter-spacing: 0.4px;
+    color: #fff;
+    padding: 4px 0;
+    background: linear-gradient(90deg, var(--navy-soft), var(--navy));
+    box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+  }
 
   .aw-sub-note {
     margin: 8px 0 0 18px;
@@ -195,8 +213,9 @@
     .sem-body { padding: 14px 20px 18px; }
     .aw-name { font-size: 14px; }
     .aw-tag { font-size: 10px; padding: 3px 10px; }
-    .aw-sub-name { font-size: 14px; white-space: normal; min-width: 0; }
-    .aw-sub-row { flex-wrap: wrap; row-gap: 6px; }
+    .aw-sub-name { font-size: 14px; }
+    .aw-sub-row { padding: 10px 62px 10px 12px; }
+    .aw-ribbon { width: 104px; right: -28px; font-size: 9.5px; top: 9px; }
     .aw-sub-list { max-width: 100%; }
   }
 </style>
@@ -321,7 +340,7 @@
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">제31기 한국장학재단 대학생 재능봉사캠프</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 김*현, 하*리, 최*수, 김*정, 이*채, 이*석)</span><span class="aw-tag">선발</span></div>
+              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 김*현, 하*리, 최*수, 김*정, 이*채, 이*석)</span><span class="aw-ribbon">선발</span></div>
             </div>
           </div>
         </div>
@@ -349,7 +368,7 @@
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">제32기 한국장학재단 대학생 재능봉사캠프</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 김*현, 하*리, 이*채, 김*리, 문*빈)</span><span class="aw-tag">선발</span></div>
+              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 김*현, 하*리, 이*채, 김*리, 문*빈)</span><span class="aw-ribbon">선발</span></div>
             </div>
           </div>
         </div>
@@ -379,7 +398,7 @@
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">제33기 한국장학재단 대학생 재능봉사캠프</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 하*리, 이*채, 백*주, 권*영, 박*별, 김*은)</span><span class="aw-tag">선발</span></div>
+              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 하*리, 이*채, 백*주, 권*영, 박*별, 김*은)</span><span class="aw-ribbon">선발</span></div>
             </div>
           </div>
         </div>
@@ -397,10 +416,10 @@
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">제24회 경상국립대학교 로켓피치 경연대회 5팀 참여(전원 본선 진출)</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-tag">우수상 수상</span><span class="aw-sub-name">팀 - 수면위로 (김*윤, 배*빈, 이*주)</span></div>
-              <div class="aw-sub-row"><span class="aw-tag">우수상 수상</span><span class="aw-sub-name">팀 - TROTTRIP (옥*윤, 최*원, 김*지)</span></div>
-              <div class="aw-sub-row"><span class="aw-tag">장려상 수상</span><span class="aw-sub-name">팀 - WOD (김*호, 강*은, 노*지)</span></div>
-              <div class="aw-sub-row"><span class="aw-tag">장려상 수상</span><span class="aw-sub-name">팀 - 슬기로운취준생활 (김*유, 하*진, 강*민)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">우수상 수상</span><span class="aw-sub-name">팀 - 수면위로 (김*윤, 배*빈, 이*주)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">우수상 수상</span><span class="aw-sub-name">팀 - TROTTRIP (옥*윤, 최*원, 김*지)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">장려상 수상</span><span class="aw-sub-name">팀 - WOD (김*호, 강*은, 노*지)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">장려상 수상</span><span class="aw-sub-name">팀 - 슬기로운취준생활 (김*유, 하*진, 강*민)</span></div>
             </div>
           </div>
           <div class="aw-row"><span class="aw-bullet"></span><span class="aw-name">2026 전국 로켓피치 경진대회 1팀 참여</span></div>
@@ -408,27 +427,27 @@
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">2026 GNU 개척리더스 창업아이디어 해커톤 경진대회 4팀 참여 (2팀 본선 진출)</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-tag">최우수상</span><span class="aw-sub-name">(이*연, 옥*윤, 강*민, 최*원, 하*진)</span></div>
-              <div class="aw-sub-row"><span class="aw-tag">우수상</span><span class="aw-sub-name">(오*수, 박*빈)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">최우수상</span><span class="aw-sub-name">(이*연, 옥*윤, 강*민, 최*원, 하*진)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">우수상</span><span class="aw-sub-name">(오*수, 박*빈)</span></div>
             </div>
           </div>
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">2026 동남권 대학생 창업 경진대회</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-tag">장려상 수상</span><span class="aw-sub-name">팀 - WOD (김*호, 강*은, 노*지, 하*진, 박*인)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">장려상 수상</span><span class="aw-sub-name">팀 - WOD (김*호, 강*은, 노*지, 하*진, 박*인)</span></div>
             </div>
           </div>
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">2026학년도 All About GNU: 전공 소개 UCC 기획 공모전</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-tag">최우수상</span><span class="aw-sub-name" style="white-space:normal;">팀 - 봉주르GNU (옥*윤, 강*은, 권*영, 김*지)</span></div>
-              <div class="aw-sub-row"><span class="aw-tag">최우수상</span><span class="aw-sub-name" style="white-space:normal;">팀 - 킴리더사복 (김*현, 이*채)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">최우수상</span><span class="aw-sub-name" style="white-space:normal;">팀 - 봉주르GNU (옥*윤, 강*은, 권*영, 김*지)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">최우수상</span><span class="aw-sub-name" style="white-space:normal;">팀 - 킴리더사복 (김*현, 이*채)</span></div>
             </div>
           </div>
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">2026년 경남지역 기업·직무분석 경진대회</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-tag">장려상</span><span class="aw-sub-name" style="white-space:normal;">팀 - 하이즥무 (박*영, 손*희, 박*현)</span></div>
+              <div class="aw-sub-row"><span class="aw-ribbon">장려상</span><span class="aw-sub-name" style="white-space:normal;">팀 - 하이즥무 (박*영, 손*희, 박*현)</span></div>
             </div>
           </div>
           <div class="aw-group">Supporters</div>
@@ -438,16 +457,16 @@
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">GP 동계 해외봉사 PINSKIN 부원 11명</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">강*지, 곽*율, 김*서, 박*근, 박*영, 배*빈<br>손*희, 이*연, 이*혁, 최*원, 하*진</span><span class="aw-tag">선발</span></div>
+              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">강*지, 곽*율, 김*서, 박*근, 박*영, 배*빈<br>손*희, 이*연, 이*혁, 최*원, 하*진</span><span class="aw-ribbon">선발</span></div>
             </div>
           </div>
           <div class="aw-group">Extracurricular</div>
           <div class="aw-row aw-row-stack">
             <div class="aw-head"><span class="aw-bullet"></span><span class="aw-name">제34기 한국장학재단 대학생 재능봉사캠프(4팀 참여)</span></div>
             <div class="aw-sub-list">
-              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 하*리, 이*채, 권*영, 박*별, 김*은, 강*민)</span><span class="aw-tag">선발</span></div>
-              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - AI고지구야 (김*석, 유*주, 정*원, 박*빈, 노*지, 서*원)</span><span class="aw-tag">선발</span></div>
-              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 새벽별 (김*지, 강*은, 하*진, 이*강, 이*헌, 박*인, 김*수)</span><span class="aw-tag">선발</span></div>
+              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 에이아이:음 (이*주, 하*리, 이*채, 권*영, 박*별, 김*은, 강*민)</span><span class="aw-ribbon">선발</span></div>
+              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - AI고지구야 (김*석, 유*주, 정*원, 박*빈, 노*지, 서*원)</span><span class="aw-ribbon">선발</span></div>
+              <div class="aw-sub-row"><span class="aw-sub-name" style="white-space:normal;">팀 - 새벽별 (김*지, 강*은, 하*진, 이*강, 이*헌, 박*인, 김*수)</span><span class="aw-ribbon">선발</span></div>
             </div>
           </div>
         </div>

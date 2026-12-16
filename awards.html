@@ -151,20 +151,19 @@
     font-size: 15.5px; font-weight: 600; color: var(--navy); letter-spacing: 0.1px;
   }
   .aw-tag {
-    display: inline-flex; align-items: center; gap: 4px;
+    display: inline-flex; align-items: center; gap: 5px;
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 11px; font-weight: 700; letter-spacing: 0.5px;
-    color: #3a2a06;
-    background: linear-gradient(135deg, #ffe49a, #d4a537 55%, #b8892a);
-    padding: 4px 12px 4px 10px;
-    border-radius: 100px;
-    border: 1px solid #a67c25;
-    box-shadow: 0 2px 8px rgba(180,140,40,0.45), inset 0 1px 0 rgba(255,255,255,0.5);
+    font-size: 11px; font-weight: 700; letter-spacing: 0.4px;
+    color: #fff;
+    background: var(--navy);
+    padding: 5px 16px 5px 12px;
+    clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 0 100%);
+    box-shadow: 0 2px 6px rgba(22,58,42,0.35);
   }
   .aw-tag::before {
     content: '★';
-    font-size: 10px;
-    color: #8a5f10;
+    font-size: 11px;
+    color: #fff;
   }
 
   .aw-sub-list {
@@ -189,15 +188,15 @@
   .aw-ribbon {
     position: absolute;
     top: 11px; right: -32px;
-    width: 124px;
+    width: 132px;
     text-align: center;
     transform: rotate(40deg);
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 10.5px; font-weight: 700; letter-spacing: 0.4px;
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.3px;
     color: #fff;
     padding: 4px 0;
-    background: linear-gradient(90deg, var(--navy-soft), var(--navy));
-    box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+    background: var(--navy);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.25), inset 0 0 0 1px rgba(255,255,255,0.25);
   }
 
   .aw-sub-note {
@@ -212,10 +211,10 @@
     .sem-label { font-size: 17px; }
     .sem-body { padding: 14px 20px 18px; }
     .aw-name { font-size: 14px; }
-    .aw-tag { font-size: 10px; padding: 3px 10px; }
+    .aw-tag { font-size: 11px; padding: 4px 13px 4px 10px; }
     .aw-sub-name { font-size: 14px; }
     .aw-sub-row { padding: 10px 62px 10px 12px; }
-    .aw-ribbon { width: 104px; right: -28px; font-size: 9.5px; top: 9px; }
+    .aw-ribbon { width: 112px; right: -28px; font-size: 11px; top: 9px; letter-spacing: 0.1px; }
     .aw-sub-list { max-width: 100%; }
   }
 </style>
